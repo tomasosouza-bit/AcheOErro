@@ -1,0 +1,16 @@
+1. O arquivo Index.html não contém os links para JS e CSS
+
+2. palavra "id" estava em maiusculo
+
+3. não consta "async" antes de function
+
+4. não consta "await" depois das variaveis const declaradas
+
+5. falta da "!" na condição if
+
+6. falta "(erro)" no catch
+
+7. titulo deveria ser title
+
+8. faltam "()" após json
+
